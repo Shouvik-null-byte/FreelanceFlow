@@ -1,0 +1,38 @@
+frontend/
+├── app/
+│   ├── (auth)/
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   ├── signup/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   ├── (dashboard)/
+│   │   ├── dashboard/
+│   │   │   └── page.tsx
+│   │   ├── clients/
+│   │   │   └── page.tsx
+│   │   ├── invoices/
+│   │   │   └── page.tsx
+│   │   ├── earnings/
+│   │   │   └── page.tsx
+│   │   ├── taxes/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   ├── api/
+│   │   └── auth/
+│   │       └── callback/
+│   │           └── route.ts
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   ├── ui/
+│   ├── dashboard/
+│   ├── clients/
+│   ├── invoices/
+│   └── taxes/
+├── lib/
+│   ├── supabase/
+│   ├── utils/
+│   └── hooks/
+└── types/
+    └── index.ts

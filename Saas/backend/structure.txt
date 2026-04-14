@@ -1,0 +1,16 @@
+backend/
+    ├── app/
+    │   ├── main.py                 ← FastAPI app
+    |   |-- config.py               <- Config
+    │   ├── routes/                 ← API endpoints
+    │   │   ├── clients.py          ← /clients endpoints
+    │   │   ├── invoices.py         ← /invoices endpoints
+    │   │   └── earnings.py         ← /earnings endpoints
+    │   ├── services/               ← Business logic
+    │   │   ├── tax_service.py      ← Tax calculations
+    │   │   └── pdf_service.py      ← PDF generation
+    │   └── database.py             ← Supabase connection
+    └── .env          
+    
+    
+    
